@@ -1,0 +1,17 @@
+.bg-light {
+  background: #ffffff;
+  color: #000000;
+  padding: 20px;
+}
+
+.bg-dark {
+  background: #000000;
+  color: #ffffff;
+  padding: 20px;
+}
+
+.toggle-btn {
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
